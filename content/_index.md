@@ -18,7 +18,7 @@ This is particularly useful in sequential decision-making tasks where a machine 
 
  BERD Academy is part of BERD@NFDI; funded by the Deutsche Forschungsgemeinschaft (DFG, German Research Foundation) – 460037581
 
- If not indicated otherwise, the contents of this course are licensed under CC BY 4.0 NC
+ If not indicated otherwise, the contents of this course are licensed under CC BY 4.0
  <br> <br> <br>
 
 ## Topics
